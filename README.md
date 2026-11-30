@@ -15,6 +15,8 @@ Público meta
 
 El proyecto está dirigido a estudiantes que deseen aprender los fundamentos de la ciberseguridad y desarrollar hábitos seguros al utilizar Internet, redes sociales y dispositivos digitales.
 
+Manual de instalacion: https://6f33fa7f78ea46e2aaca-my.sharepoint.com/:w:/g/personal/ashley_araya_ucr_ac_cr/IQDruZR6cvV9RaEmt8TkCM9vAQWq1kbhWNTzJZj1jHMsjE0?e=UG5xTe
+
 Manual del usuario: https://1drv.ms/w/c/8338B76B03009064/IQBn-uLvryyHT7OX0TSn9M35AcbqfAoa1hJzZQiGMnxEv38?e=Qa2Fkq
 
 Documentación técnica: https://6f33fa7f78ea46e2aaca-my.sharepoint.com/:w:/g/personal/ashley_araya_ucr_ac_cr/IQDrBn79_hoRSYs1D9l1ebdIAdLhhFz2Z6cJ5wmOYjPhFdU?e=pDw9kT
